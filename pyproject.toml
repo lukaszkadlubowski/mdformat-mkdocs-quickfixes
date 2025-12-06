@@ -1,0 +1,17 @@
+[build-system]
+requires = ["uv_build>=0.9.15,<0.10.0"]
+build-backend = "uv_build"
+
+[project]
+name = "mdformat_mkdocs_quickfixes"
+version = "0.0.1"
+authors = [{ "name" = "Lukasz A. Kadlubowski" }]
+license = "MIT"
+requires-python = ">=3.13.0"
+dependencies = ["mdformat >= 1.0.0", "mdformat-mkdocs >= 5.1.1"]
+
+[project.entry-points."mdformat.parser_extension"]
+mkdocs_quickfixes = "mdformat_mkdocs_quickfixes"
+
+[tool.uv.build-backend]
+module-root = ""
